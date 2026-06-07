@@ -1,0 +1,315 @@
+{
+  "meta": {
+    "title": "Akor Job Agency — Praca w Holandii i Polsce",
+    "description": "Legalne zatrudnienie w Holandii i Polsce. Sprawdzeni pracodawcy, pomoc z dokumentami i opieka nad kandydatami."
+  },
+  "header": {
+    "home": "Strona główna",
+    "jobs": "Oferty pracy",
+    "about": "O firmie",
+    "contact": "Kontakt",
+    "apply": "Aplikuj"
+  },
+  "footer": {
+    "companyDescription": "Praca w Holandii i Polsce. Pomagamy kandydatom znaleźć legalne zatrudnienie za granicą.",
+    "navigation": "Nawigacja",
+    "home": "Strona główna",
+    "jobs": "Oferty pracy",
+    "apply": "Aplikuj",
+    "about": "O firmie",
+    "contact": "Kontakt",
+    "documents": "Dokumenty",
+    "privacy": "Polityka prywatności",
+    "agreement": "Regulamin",
+    "rights": "Wszelkie prawa zastrzeżone. Strona powstała rękami @moveton_01 i filiżanką kawy."
+  },
+  "common": {
+    "countries": {
+      "netherlands": "Holandia",
+      "poland": "Polska"
+    },
+    "cities": {
+      "amsterdam": "Amsterdam",
+      "rotterdam": "Rotterdam",
+      "warsaw": "Warszawa",
+      "poznan": "Poznań"
+    },
+    "categories": {
+      "warehouse": "Magazyn",
+      "greenhouse": "Szklarnia",
+      "packing": "Pakowanie",
+      "production": "Produkcja"
+    },
+    "housing": "Zakwaterowanie",
+    "transport": "Transport",
+    "perHour": "/ godz.",
+    "hoursPerWeek": "godzin tygodniowo"
+  },
+  "home": {
+    "badge": "Praca w Holandii i Polsce",
+    "title": "Znajdź pracę za granicą razem z Akor Job Agency",
+    "subtitle": "Pomagamy kandydatom znaleźć legalną pracę, załatwić dokumenty i przejść przez cały proces zatrudnienia.",
+    "applyCta": "Aplikuj",
+    "viewJobsCta": "Zobacz oferty",
+    "stats": {
+      "candidates": "Zatrudnionych kandydatów",
+      "employers": "Pracodawców",
+      "vacancies": "Aktualnych ofert"
+    }
+  },
+  "countries": {
+    "title": "Kraje zatrudnienia",
+    "viewJobs": "Zobacz oferty →",
+    "netherlands": {
+      "vacancies": "25+ ofert",
+      "description": "Magazyny, szklarnie, produkcja i logistyka."
+    },
+    "poland": {
+      "vacancies": "20+ ofert",
+      "description": "Produkcja, pakowanie i zawody budowlane."
+    }
+  },
+  "advantages": {
+    "title": "Dlaczego warto wybrać Akor Job Agency",
+    "subtitle": "Wspieramy kandydatów na każdym etapie zatrudnienia.",
+    "legal": {
+      "title": "Legalne zatrudnienie",
+      "description": "Współpracujemy wyłącznie ze sprawdzonymi pracodawcami i oficjalnymi umowami."
+    },
+    "documents": {
+      "title": "Pomoc z dokumentami",
+      "description": "Doradzamy w przygotowaniu niezbędnych dokumentów i pozwoleń."
+    },
+    "housing": {
+      "title": "Zakwaterowanie i transport",
+      "description": "Dla większości ofert zapewniamy zakwaterowanie i dojazd do pracy."
+    },
+    "choice": {
+      "title": "Szeroki wybór ofert",
+      "description": "Magazyny, produkcja, szklarnie, logistyka i inne branże."
+    }
+  },
+  "process": {
+    "title": "Jak przebiega zatrudnienie",
+    "subtitle": "Tylko 4 proste kroki do Twojej nowej pracy.",
+    "apply": {
+      "title": "Złóż zgłoszenie",
+      "description": "Wypełnij formularz i prześlij swoje dane kontaktowe."
+    },
+    "consultation": {
+      "title": "Konsultacja",
+      "description": "Nasz menedżer skontaktuje się z Tobą i doprecyzuje szczegóły."
+    },
+    "selection": {
+      "title": "Dobór oferty",
+      "description": "Dobieramy pracę najlepiej dopasowaną do Twojego doświadczenia."
+    },
+    "departure": {
+      "title": "Wyjazd do pracy",
+      "description": "Pomagamy z dokumentami i towarzyszymy aż do zatrudnienia."
+    }
+  },
+  "popularJobs": {
+    "title": "Popularne oferty",
+    "subtitle": "Aktualne propozycje od sprawdzonych pracodawców.",
+    "viewAll": "Zobacz wszystkie →",
+    "details": "Szczegóły"
+  },
+  "testimonials": {
+    "title": "Opinie pracowników",
+    "subtitle": "Co mówią kandydaci, którzy znaleźli pracę przez Akor Job Agency",
+    "first": {
+      "name": "Aleksander",
+      "country": "Holandia",
+      "text": "Dziękuję Akor Job Agency za pomoc z dokumentami i zatrudnieniem. Pracuję już 8 miesięcy w magazynie."
+    },
+    "second": {
+      "name": "Maria",
+      "country": "Polska",
+      "text": "Bardzo szybko znaleźli ofertę. Menedżer był zawsze w kontakcie."
+    },
+    "third": {
+      "name": "Dmitrij",
+      "country": "Holandia",
+      "text": "Pomogli z zakwaterowaniem i transportem. Wszystkie warunki były zgodne z opisem oferty."
+    }
+  },
+  "cta": {
+    "title": "Gotowy, by zacząć pracę za granicą?",
+    "subtitle": "Złóż zgłoszenie, a nasz menedżer pomoże dobrać odpowiednią ofertę.",
+    "button": "Złóż zgłoszenie"
+  },
+  "about": {
+    "title": "O firmie",
+    "whoWeAre": {
+      "title": "Kim jesteśmy",
+      "text": "Akor Job Agency to agencja zatrudnienia, która pomaga kandydatom znaleźć legalną pracę w Holandii i Polsce."
+    },
+    "mission": {
+      "title": "Nasza misja",
+      "text": "Sprawić, by proces poszukiwania pracy za granicą był prosty, przejrzysty i bezpieczny dla każdego kandydata."
+    },
+    "whatWeDo": {
+      "title": "Czym się zajmujemy",
+      "items": [
+        "Dobór ofert pracy",
+        "Przygotowanie dokumentów",
+        "Opieka nad kandydatami",
+        "Współpraca z pracodawcami"
+      ]
+    },
+    "whyUs": {
+      "title": "Dlaczego wybierają nas",
+      "items": [
+        "Sprawdzeni pracodawcy",
+        "Legalne zatrudnienie",
+        "Wsparcie na każdym etapie",
+        "Pomoc z dokumentami"
+      ]
+    }
+  },
+  "contact": {
+    "title": "Kontakt",
+    "subtitle": "Skontaktuj się z nami",
+    "phone": "Telefon",
+    "email": "Email",
+    "whatsapp": "WhatsApp",
+    "telegram": "Telegram"
+  },
+  "apply": {
+    "title": "Złóż zgłoszenie",
+    "subtitle": "Wypełnij formularz, a nasz menedżer skontaktuje się z Tobą w celu doboru oferty."
+  },
+  "jobsPage": {
+    "title": "Aktualne oferty pracy",
+    "subtitle": "Praca w Holandii i Polsce od sprawdzonych pracodawców.",
+    "found": "Znaleziono ofert: {count}",
+    "allJobs": "Wszystkie oferty",
+    "allCategories": "Wszystkie kategorie",
+    "notFoundTitle": "Nie znaleziono ofert",
+    "notFoundText": "Spróbuj zmienić filtry.",
+    "details": "Szczegóły →",
+    "loading": "Ładowanie..."
+  },
+  "jobDetails": {
+    "housingProvided": "Zakwaterowanie zapewnione",
+    "transportProvided": "Transport zapewniony",
+    "location": "Lokalizacja",
+    "employer": "Pracodawca",
+    "salary": "Wynagrodzenie",
+    "schedule": "Grafik",
+    "description": "Opis",
+    "requirements": "Wymagania",
+    "benefits": "Co zapewnia pracodawca",
+    "applyTitle": "Aplikuj na tę ofertę",
+    "applyButton": "Aplikuj",
+    "sidebarTitle": "Oferta pracy",
+    "sidebarText": "Aktualna oferta od sprawdzonego pracodawcy."
+  },
+  "forms": {
+    "candidate": {
+      "fullName": "Imię i nazwisko",
+      "phone": "Telefon",
+      "email": "Email",
+      "citizenship": "Obywatelstwo",
+      "country": "Kraj zamieszkania",
+      "age": "Wiek",
+      "experience": "Doświadczenie zawodowe",
+      "license": "Prawo jazdy",
+      "english": "Poziom angielskiego",
+      "additional": "Dodatkowe informacje",
+      "submit": "Wyślij zgłoszenie",
+      "successTitle": "Dziękujemy za zgłoszenie!",
+      "successText": "Skontaktujemy się z Tobą wkrótce."
+    },
+    "contact": {
+      "name": "Twoje imię",
+      "email": "Email",
+      "message": "Wiadomość",
+      "submit": "Wyślij wiadomość",
+      "successTitle": "Wiadomość wysłana",
+      "successText": "Odpowiemy Ci wkrótce."
+    },
+    "jobApplication": {
+      "fullName": "Imię i nazwisko",
+      "phone": "Telefon",
+      "email": "Email",
+      "country": "Kraj zamieszkania",
+      "experience": "Doświadczenie zawodowe",
+      "comment": "Komentarz",
+      "gdpr": "Wyrażam zgodę na przetwarzanie danych osobowych",
+      "privacy": "Akceptuję politykę prywatności",
+      "submit": "Wyślij zgłoszenie",
+      "successTitle": "Dziękujemy za zgłoszenie!",
+      "successText": "Menedżer skontaktuje się z Tobą wkrótce."
+    }
+  },
+  "notFound": {
+    "title": "Nie znaleziono strony",
+    "text": "Link może być nieaktualny lub został wpisany niepoprawnie.",
+    "home": "Strona główna",
+    "viewJobs": "Zobacz oferty"
+  },
+  "jobsData": {
+    "warehousePicker": {
+      "title": "Kompletujący zamówienia w magazynie",
+      "description": "Praca w nowoczesnym magazynie przy kompletacji zamówień internetowych. Skanowanie towarów, kompletacja zamówień i przygotowanie do wysyłki.",
+      "requirements": [
+        "Podstawowy angielski",
+        "Wytrzymałość fizyczna",
+        "Odpowiedzialność"
+      ],
+      "benefits": [
+        "Oficjalna umowa",
+        "Zakwaterowanie zapewnione",
+        "Transport do pracy",
+        "Ubezpieczenie zdrowotne"
+      ]
+    },
+    "greenhouseWorker": {
+      "title": "Pracownik szklarni",
+      "description": "Pielęgnacja roślin, zbiór warzyw i owoców, sortowanie produkcji i przygotowanie do pakowania.",
+      "requirements": [
+        "Chęć do pracy",
+        "Dokładność",
+        "Gotowość do pracy w szklarni"
+      ],
+      "benefits": [
+        "Oficjalne zatrudnienie",
+        "Zakwaterowanie zapewnione",
+        "Szkolenie na miejscu",
+        "Stabilne zatrudnienie"
+      ]
+    },
+    "packer": {
+      "title": "Pakowacz produktów",
+      "description": "Pakowanie gotowych produktów, kontrola jakości i przygotowanie towarów do wysyłki do klientów.",
+      "requirements": [
+        "Spostrzegawczość",
+        "Odpowiedzialność",
+        "Doświadczenie nie jest wymagane"
+      ],
+      "benefits": [
+        "Oficjalna umowa",
+        "Transport do pracy",
+        "Premie za wydajność",
+        "Stabilny grafik"
+      ]
+    },
+    "productionOperator": {
+      "title": "Operator produkcji",
+      "description": "Praca na linii produkcyjnej, kontrola sprzętu i przestrzeganie standardów jakości.",
+      "requirements": [
+        "Myślenie techniczne",
+        "Odpowiedzialność",
+        "Gotowość do pracy zmianowej"
+      ],
+      "benefits": [
+        "Zakwaterowanie zapewnione",
+        "Transport do zakładu",
+        "Ubezpieczenie zdrowotne",
+        "Rozwój kariery"
+      ]
+    }
+  }
+}

@@ -1,0 +1,315 @@
+{
+  "meta": {
+    "title": "Akor Job Agency — Work in the Netherlands and Poland",
+    "description": "Legal employment in the Netherlands and Poland. Verified employers, help with documents and candidate support."
+  },
+  "header": {
+    "home": "Home",
+    "jobs": "Jobs",
+    "about": "About",
+    "contact": "Contacts",
+    "apply": "Apply"
+  },
+  "footer": {
+    "companyDescription": "Work in the Netherlands and Poland. We help candidates find legal employment abroad.",
+    "navigation": "Navigation",
+    "home": "Home",
+    "jobs": "Jobs",
+    "apply": "Apply",
+    "about": "About Us",
+    "contact": "Contact",
+    "documents": "Documents",
+    "privacy": "Privacy Policy",
+    "agreement": "Terms of Service",
+    "rights": "All rights reserved. The site was created with the hands of @moveton_01 and a cup of coffee."
+  },
+  "common": {
+    "countries": {
+      "netherlands": "Netherlands",
+      "poland": "Poland"
+    },
+    "cities": {
+      "amsterdam": "Amsterdam",
+      "rotterdam": "Rotterdam",
+      "warsaw": "Warsaw",
+      "poznan": "Poznań"
+    },
+    "categories": {
+      "warehouse": "Warehouse",
+      "greenhouse": "Greenhouse",
+      "packing": "Packing",
+      "production": "Production"
+    },
+    "housing": "Housing",
+    "transport": "Transport",
+    "perHour": "/ hour",
+    "hoursPerWeek": "hours per week"
+  },
+  "home": {
+    "badge": "Work in the Netherlands and Poland",
+    "title": "Find a job abroad with Akor Job Agency",
+    "subtitle": "We help candidates find legal work, arrange documents and guide them through the entire employment process.",
+    "applyCta": "Apply",
+    "viewJobsCta": "View jobs",
+    "stats": {
+      "candidates": "Employed candidates",
+      "employers": "Employers",
+      "vacancies": "Current vacancies"
+    }
+  },
+  "countries": {
+    "title": "Countries of employment",
+    "viewJobs": "View jobs →",
+    "netherlands": {
+      "vacancies": "25+ vacancies",
+      "description": "Warehouses, greenhouses, production and logistics."
+    },
+    "poland": {
+      "vacancies": "20+ vacancies",
+      "description": "Production, packing and construction trades."
+    }
+  },
+  "advantages": {
+    "title": "Why choose Akor Job Agency",
+    "subtitle": "We support candidates at every stage of employment.",
+    "legal": {
+      "title": "Legal employment",
+      "description": "We work only with verified employers and official contracts."
+    },
+    "documents": {
+      "title": "Help with documents",
+      "description": "We advise on preparing the necessary documents and permits."
+    },
+    "housing": {
+      "title": "Housing and transport",
+      "description": "Most vacancies include housing and transport to work."
+    },
+    "choice": {
+      "title": "Wide choice of jobs",
+      "description": "Warehouses, production, greenhouses, logistics and other fields."
+    }
+  },
+  "process": {
+    "title": "How employment works",
+    "subtitle": "Just 4 simple steps to your new job.",
+    "apply": {
+      "title": "Submit a request",
+      "description": "Fill out the form and send us your contact details."
+    },
+    "consultation": {
+      "title": "Consultation",
+      "description": "Our manager will contact you and clarify the details."
+    },
+    "selection": {
+      "title": "Job selection",
+      "description": "We select the job that best fits your experience."
+    },
+    "departure": {
+      "title": "Departure for work",
+      "description": "We help with documents and accompany you until employment."
+    }
+  },
+  "popularJobs": {
+    "title": "Popular jobs",
+    "subtitle": "Current offers from verified employers.",
+    "viewAll": "View all →",
+    "details": "Learn more"
+  },
+  "testimonials": {
+    "title": "Employee reviews",
+    "subtitle": "What candidates who found work through Akor Job Agency say",
+    "first": {
+      "name": "Alexander",
+      "country": "Netherlands",
+      "text": "Thanks to Akor Job Agency for help with documents and employment. I have been working at a warehouse for 8 months."
+    },
+    "second": {
+      "name": "Maria",
+      "country": "Poland",
+      "text": "They found a job very quickly. The manager was always in touch."
+    },
+    "third": {
+      "name": "Dmitry",
+      "country": "Netherlands",
+      "text": "They helped with housing and transport. Everything matched the job description."
+    }
+  },
+  "cta": {
+    "title": "Ready to start working abroad?",
+    "subtitle": "Submit a request and our manager will help you find a suitable job.",
+    "button": "Submit a request"
+  },
+  "about": {
+    "title": "About the company",
+    "whoWeAre": {
+      "title": "Who we are",
+      "text": "Akor Job Agency is an employment agency that helps candidates find legal work in the Netherlands and Poland."
+    },
+    "mission": {
+      "title": "Our mission",
+      "text": "To make the process of finding work abroad simple, transparent and safe for every candidate."
+    },
+    "whatWeDo": {
+      "title": "What we do",
+      "items": [
+        "Job selection",
+        "Document preparation",
+        "Candidate support",
+        "Cooperation with employers"
+      ]
+    },
+    "whyUs": {
+      "title": "Why people choose us",
+      "items": [
+        "Verified employers",
+        "Legal employment",
+        "Support at every stage",
+        "Help with documents"
+      ]
+    }
+  },
+  "contact": {
+    "title": "Contacts",
+    "subtitle": "Get in touch",
+    "phone": "Phone",
+    "email": "Email",
+    "whatsapp": "WhatsApp",
+    "telegram": "Telegram"
+  },
+  "apply": {
+    "title": "Submit a request",
+    "subtitle": "Fill out the form and our manager will contact you to find a job."
+  },
+  "jobsPage": {
+    "title": "Current vacancies",
+    "subtitle": "Work in the Netherlands and Poland from verified employers.",
+    "found": "Vacancies found: {count}",
+    "allJobs": "All jobs",
+    "allCategories": "All categories",
+    "notFoundTitle": "No vacancies found",
+    "notFoundText": "Try changing the filters.",
+    "details": "Learn more →",
+    "loading": "Loading..."
+  },
+  "jobDetails": {
+    "housingProvided": "Housing provided",
+    "transportProvided": "Transport provided",
+    "location": "Location",
+    "employer": "Employer",
+    "salary": "Salary",
+    "schedule": "Schedule",
+    "description": "Description",
+    "requirements": "Requirements",
+    "benefits": "What the employer provides",
+    "applyTitle": "Apply for this job",
+    "applyButton": "Apply",
+    "sidebarTitle": "Vacancy",
+    "sidebarText": "Current vacancy from a verified employer."
+  },
+  "forms": {
+    "candidate": {
+      "fullName": "Full name",
+      "phone": "Phone",
+      "email": "Email",
+      "citizenship": "Citizenship",
+      "country": "Country of residence",
+      "age": "Age",
+      "experience": "Work experience",
+      "license": "Driving license",
+      "english": "English level",
+      "additional": "Additional information",
+      "submit": "Submit request",
+      "successTitle": "Thank you for your request!",
+      "successText": "We will contact you shortly."
+    },
+    "contact": {
+      "name": "Your name",
+      "email": "Email",
+      "message": "Message",
+      "submit": "Send message",
+      "successTitle": "Message sent",
+      "successText": "We will reply to you shortly."
+    },
+    "jobApplication": {
+      "fullName": "Full name",
+      "phone": "Phone",
+      "email": "Email",
+      "country": "Country of residence",
+      "experience": "Work experience",
+      "comment": "Comment",
+      "gdpr": "I agree to the processing of personal data",
+      "privacy": "I agree to the privacy policy",
+      "submit": "Submit request",
+      "successTitle": "Thank you for your request!",
+      "successText": "A manager will contact you shortly."
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "The link may be outdated or entered incorrectly.",
+    "home": "Go home",
+    "viewJobs": "View jobs"
+  },
+  "jobsData": {
+    "warehousePicker": {
+      "title": "Warehouse order picker",
+      "description": "Work in a modern warehouse picking online orders. Scanning goods, assembling orders and preparing them for shipment.",
+      "requirements": [
+        "Basic English",
+        "Physical endurance",
+        "Responsibility"
+      ],
+      "benefits": [
+        "Official contract",
+        "Housing provided",
+        "Transport to work",
+        "Health insurance"
+      ]
+    },
+    "greenhouseWorker": {
+      "title": "Greenhouse worker",
+      "description": "Plant care, harvesting vegetables and fruit, sorting produce and preparing it for packing.",
+      "requirements": [
+        "Willingness to work",
+        "Accuracy",
+        "Readiness to work in a greenhouse"
+      ],
+      "benefits": [
+        "Official employment",
+        "Housing provided",
+        "On-site training",
+        "Stable employment"
+      ]
+    },
+    "packer": {
+      "title": "Product packer",
+      "description": "Packing finished products, quality control and preparing goods for shipment to customers.",
+      "requirements": [
+        "Attentiveness",
+        "Responsibility",
+        "No experience required"
+      ],
+      "benefits": [
+        "Official contract",
+        "Transport to work",
+        "Performance bonuses",
+        "Stable schedule"
+      ]
+    },
+    "productionOperator": {
+      "title": "Production operator",
+      "description": "Work on the production line, equipment control and compliance with quality standards.",
+      "requirements": [
+        "Technical mindset",
+        "Responsibility",
+        "Readiness for shift work"
+      ],
+      "benefits": [
+        "Housing provided",
+        "Transport to the plant",
+        "Health insurance",
+        "Career growth"
+      ]
+    }
+  }
+}
