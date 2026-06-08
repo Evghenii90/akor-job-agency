@@ -24,7 +24,7 @@ export async function generateMetadata({
   return {
     title: {
       default: t("title"),
-      template: "%s | Akor Direct",
+      template: "%s | Akor Job Agency",
     },
     description: t("description"),
   };
